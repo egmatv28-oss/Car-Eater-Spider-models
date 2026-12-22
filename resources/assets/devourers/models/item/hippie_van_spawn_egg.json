@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "devourers:item/hippie_van_spawn_egg"
+  }
+}

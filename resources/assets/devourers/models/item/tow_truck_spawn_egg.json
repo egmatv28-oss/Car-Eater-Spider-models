@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "devourers:item/tow_truck_spawn_egg"
+  }
+}

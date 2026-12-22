@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "devourers:item/lightning_racer_spawn_egg"
+  }
+}
